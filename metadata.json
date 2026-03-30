@@ -1,0 +1,5 @@
+{
+  "name": "Terminal Reminders",
+  "description": "A retro-futuristic terminal-style reminder app with calendar view, push notifications, and email alerts.",
+  "requestFramePermissions": ["notifications"]
+}
